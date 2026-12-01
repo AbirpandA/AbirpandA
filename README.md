@@ -46,7 +46,7 @@
 │  │  Following:        0                                                 │
 │  │  Repositories:     0                                                 │
 │  │  Contributions:    0                                                 │
-│  ╰─ Last Updated: 2026-11-30                                            │
+│  ╰─ Last Updated: 2026-12-01                                            │
 │                                                                         │
 │  ╭─ LEETCODE STATS                                                      │
 │  │  Total Solved:     213                                               │
@@ -54,7 +54,7 @@
 │  │  Medium:           115                                               │
 │  │  Hard:             15                                                │
 │  │  Acceptance Rate:  74.58%                                            │
-│  ╰─ Last Updated: 2026-11-30                                            │
+│  ╰─ Last Updated: 2026-12-01                                            │
 │                                                                         │
 └─────────────────────────────────────────────────────────────────────────┘
 
@@ -100,7 +100,7 @@
 └─────────────────────────────────────────────────────────────────────────┘
 
 ╔═════════════════════════════════════════════════════════════════════════╗
-║  Last Updated: 2026-11-30T13:54:23.177Z                                 ║
+║  Last Updated: 2026-12-01T21:23:14.599Z                                 ║
 ║  Auto-updated daily via GitHub Actions •                                ║
 ║                                                                         ║
 ║  "Code today, scale tomorrow" - Abir Panda                              ║
